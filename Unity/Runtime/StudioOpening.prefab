@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6628288327114949431
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3301553390085020518}
+  - component: {fileID: 7425649748829017463}
+  m_Layer: 0
+  m_Name: StudioOpening
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3301553390085020518
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6628288327114949431}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7425649748829017463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6628288327114949431}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c868eef561f151e47b75736f4c54266b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playOnStart: 1
+  placeInFrontOfCamera: 1
+  finished:
+    m_PersistentCalls:
+      m_Calls: []
+  sound: {fileID: 8300000, guid: 0dfcdd86398943439fe7b6a24541e4d5, type: 3}
+  markCurve: {fileID: 2100000, guid: b048adbed258a424291eabbd4cca67ef, type: 2}
+  markCircles: {fileID: 2100000, guid: 4eb8e10e9dad75a4caa71c82fec8db34, type: 2}
+  type: {fileID: 2100000, guid: 2c67aca59c5e9d94caeeb4fb6502a18b, type: 2}
+  code: {fileID: 2100000, guid: 2c2001031fab1104d80b5df882b8067e, type: 2}
+  logo: {fileID: 2100000, guid: 7f9a4cf95136e474ab7f9e50e6dedf3e, type: 2}

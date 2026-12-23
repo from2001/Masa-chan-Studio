@@ -1,0 +1,17 @@
+{
+  "name": "com.masachan-studio.opening",
+  "version": "1.0.0",
+  "displayName": "Masa-chan Studio Opening",
+  "description": "The opening of Masa-chan Studio: a circle opens, closes again, and becomes the sign of STYLY. 15 seconds, drawn by one line of code, with sound.",
+  "unity": "6000.0",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "author": {
+    "name": "Masa-chan Studio",
+    "url": "https://github.com/from2001/Masa-chan-Studio"
+  },
+  "documentationUrl": "https://github.com/from2001/Masa-chan-Studio#readme",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.3",
+    "com.unity.modules.audio": "1.0.0"
+  }
+}
